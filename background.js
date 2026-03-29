@@ -1,5 +1,3 @@
-// Count lives in local storage and is reset on browser startup/install.
-// This approximates "reset after power off" while keeping the value reliable for MV3 service worker.
 function incrementBlockedCount() {
   chrome.storage.local.get(["count"], (data) => {
     const count = (data.count || 0) + 1;

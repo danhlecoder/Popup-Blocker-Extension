@@ -11,9 +11,9 @@ A lightweight Chrome extension to block popup windows and suspicious redirect ta
 
 ## Interface Preview
 
-![Popup Blocker UI](./img/img.png)
+![Popup Blocker UI](./docs/screenshot.png)
 
 ## Extention
 
-`https://github.com/your-username/popup-blocker-extension`
+`https://chromewebstore.google.com/detail/bbfbmoidmlldhkioodbmpdbmdmipnmop?utm_source=item-share-cb`
 
